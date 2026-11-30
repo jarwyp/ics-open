@@ -1,0 +1,39 @@
+# --- Private data: never commit -------------------------------------------
+# Real invitations from the mailbox (contain names, e-mails, meeting links).
+private-examples/
+# Any calendar file except the anonymized test fixtures.
+*.ics
+*.vcs
+!tests/fixtures/*.ics
+!tests/fixtures/*.vcs
+
+# Google OAuth client and tokens (normally in ~/.config/ics-open, but just in case).
+client_secret*.json
+tokens/
+*.token.json
+
+# Logs and local state copies
+*.log
+mimeapps.list*
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Editors / OS / tools -------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+.claude/settings.local.json
